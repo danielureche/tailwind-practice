@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <!-- Display y Flexbox en Tailwind -->
+    <p class="block bg-blue-200">Soy un parrafo block</p>
+    <span class="inline bg-green-200">Soy inline</span>
+    <span class="inline-block bg-red-200 w-32">Soy inline-block</span>
+    <p class="hidden">Este párrafo está oculta</p>
+
+    <div class="flex bg-gray-200 mt-2 p-4">
+        <div class="bg-blue-400 p-2 m-2">Elemento 1</div>
+        <div class="bg-blue-400 p-2 m-2">Elemento 2</div>
+    </div>
+
+    <!-- Grid en Tailwind -->
+    <div class="grid grid-cols-3 gap-4 bg-gray-200 mt-2 p-4">
+        <div class="bg-red-400 p-4">1</div>
+        <div class="bg-red-400 p-4">2</div>
+        <div class="bg-red-400 p-4">3</div>
+    </div>
+    <div class="grid grid-cols-3 justify-center items-end gap-4 bg-gray-200 mt-2 p-4 h-48">
+        <div class="bg-red-400 p-4">1</div>
+        <div class="bg-red-400 p-4">2</div>
+        <div class="bg-red-400 p-4">3</div>
+    </div>
+
+    <!-- Flexbox en Tailwind -->
+    <div class="flex justify-center bg-gray-200 gap-2 mt-2 p-4">
+        <div class="bg-red-400 p-4">A</div>
+        <div class="bg-green-400 p-4">B</div>
+        <div class="bg-red-400 p-4">C</div>
+        <div class="bg-green-400 p-4">D</div>
+    </div>
+    <div class="flex justify-start bg-gray-200 gap-2 mt-2 p-4">
+        <div class="bg-red-400 p-4">A</div>
+        <div class="bg-green-400 p-4">B</div>
+        <div class="bg-red-400 p-4">C</div>
+        <div class="bg-green-400 p-4">D</div>
+    </div>
+    <div class="flex justify-end bg-gray-200 gap-2 mt-2 p-4">
+        <div class="bg-red-400 p-4">A</div>
+        <div class="bg-green-400 p-4">B</div>
+        <div class="bg-red-400 p-4">C</div>
+        <div class="bg-green-400 p-4">D</div>
+    </div>
+    <div class="flex justify-between bg-gray-200 gap-2 mt-2 p-4">
+        <div class="bg-red-400 p-4">A</div>
+        <div class="bg-green-400 p-4">B</div>
+        <div class="bg-red-400 p-4">C</div>
+        <div class="bg-green-400 p-4">D</div>
+    </div>
+    <div class="flex justify-around bg-gray-200 gap-2 mt-2 p-4">
+        <div class="bg-red-400 p-4">A</div>
+        <div class="bg-green-400 p-4">B</div>
+        <div class="bg-red-400 p-4">C</div>
+        <div class="bg-green-400 p-4">D</div>
+    </div>
+
+    <!-- Flexbox - items -->
+    <div class="flex items-center h-40 bg-gray-200 mt-2 p-4">
+        <div class="bg-gray-400 p-2">A</div>
+    </div>
+    <div class="flex items-end h-40 bg-gray-200 gap-2 mt-2 p-4">
+        <div class="bg-gray-400 p-2">A</div>
+        <div class="bg-gray-400 p-2">B</div>
+    </div>
+
+    <div class="flex flex-col flex-wrap gap-4 bg-gray-100 mt-2 p-4 h-64">
+        <div class="bg-red-400 p-4 w-max">Elemento 1</div>
+        <div class="bg-green-400 p-4 w-max">Elemento 2</div>
+        <div class="bg-blue-400 p-4 w-max">Elemento 3</div>
+        <div class="bg-yellow-400 p-4 w-max">Elemento 4</div>
+        <div class="bg-orange-400 p-4 w-max">Elemento 5</div>
+        <div class="bg-red-400 p-4 w-max">Elemento 6</div>
+        <div class="bg-purple-400 p-4 w-max">Elemento 7</div>
+    </div>
+
+    <div class="flex bg-gray-100 mt-2 p-4">
+        <div class="bg-red-400 p-4">Crece</div>
+        <div class="bg-green-400 p-4 flex-grow">Fijo</div>
+    </div>
+
+    <div class="flex bg-gray-100 mt-2 p-4">
+        <div class="bg-red-400 p-4 flex-grow-2">Crecimiento 1</div>
+        <div class="bg-green-400 p-4 flex-grow">Crecimiento 2</div>
+    </div>
+
+    <div class="flex bg-gray-100 mt-2 p-4">
+        <div class="bg-red-400 p-4 flex-shrink">Crecimiento 1</div>
+        <div class="bg-green-400 p-4">Crecimiento 2</div>
+    </div>
+
+    <!-- Grid -->
+    <div class="grid grid-rows-3 gap-4 bg-gray-100 mt-2 p-4">
+        <div class="bg-red-400 p-4">Fila 1</div>
+        <div class="bg-green-400 p-4">Fila 2</div>
+        <div class="bg-blue-400 p-4">Fila 3</div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-4 bg-gray-200 mt-2 p-4">
+        <div class="bg-red-400 p-4 col-span-2">Col 1 y 2</div>
+        <div class="bg-green-400 p-4">Col 3</div>
+        <div class="bg-blue-400 p-4">Col 4</div>
+        <div class="bg-yellow-400 p-4 col-span-2">Col 5 y 6</div>
+    </div>
+
+    <div class="grid grid-rows-3 gap-4 bg-gray-200 mt-2 p-4">
+        <div class="bg-red-400 p-4 row-span-2">Fila 1 y 2</div>
+        <div class="bg-green-400 p-4">Fila 3</div>
+        <div class="bg-blue-400 p-4">Fila 4</div>
+        <div class="bg-yellow-400 p-4 col-span-2">Col 1 y 2</div>
+    </div>
+
+    <div class="grid grid-cols-[2fr_1fr] bg-gray-200 gap-4 mt-2 p-4" 2fr_1fr="">
+        <div class="bg-red-400 p-4">Ocupa 2 partes</div>
+        <div class="bg-green-400 p-4">Ocupa 1 parte</div>
+    </div>
+
+    <div class="grid grid-cols-auto-fill bg-gray-200 min-w-[150px] p-4 mt-4 gap-4">
+        <div class="bg-red-400 p-4">1</div>
+        <div class="bg-green-400 p-4">2</div>
+        <div class="bg-blue-400 p-4">3</div>
+    </div>
+</body>
+</html>
